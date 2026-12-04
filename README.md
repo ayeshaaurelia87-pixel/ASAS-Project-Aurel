@@ -8,9 +8,9 @@ Aplikasi ini memiliki fitur login agar pengguna dapat masuk sebelum menggunakan 
 
 **Fitur Aplikasi:**
 1. Login pengguna.
-![Gambar](OutPut1.png)
-2. Menambahkan data buku.
 
+2. Menambahkan data buku.
+![Gambar](Output1.png)
 3. Menampilkan dan mencari data buku.
 
 4. Mengubah data buku.
