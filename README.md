@@ -8,22 +8,23 @@ Aplikasi ini memiliki fitur login agar pengguna dapat masuk sebelum menggunakan 
 
 **Fitur Aplikasi:**
 1. Login pengguna.
-
+![Gambar](login.png)
 2. Menambahkan data buku.
 ![Gambar](Output1.png)
 3. Menampilkan dan mencari data buku.
-
+![Gambar](OutPut2.png)
 4. Mengubah data buku.
-
+![Gambar](OutPut3.png)
 5. Menghapus data buku.
-
+![Gambar](OutPut4.png)
 6. Melakukan peminjaman buku.
-
+![Gambar](OutPut5.png)
 7. Melakukan pengembalian buku.
-
+![Gambar](OutPut6.png)
 8. Menghitung denda keterlambatan.
-
-9. Keluar dari aplikasi.
+![Gambar](denda.png)
+10. Keluar dari aplikasi.
+![Gambar](OutPut7.png)
 
 ## 2. Use Case Diagram
 
