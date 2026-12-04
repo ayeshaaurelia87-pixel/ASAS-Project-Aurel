@@ -1,3 +1,10 @@
+## IDENTITAS
+Nama: Aurelia Ayesha Azzahratunnisa
+
+Absen: 06
+
+Kelas: X-PPLG
+
 # PERPUSTAKAAN MINI
 
 ## 1. Deskripsi Aplikasi
@@ -22,7 +29,7 @@ Aplikasi ini memiliki fitur login agar pengguna dapat masuk sebelum menggunakan 
 7. Melakukan pengembalian buku.
 ![Gambar](OutPut6.png)
 8. Menghitung denda keterlambatan.
-![Gambar](denda.png)
+![Gambar](Denda.png)
 10. Keluar dari aplikasi.
 ![Gambar](OutPut7.png)
 
@@ -47,7 +54,7 @@ Use Case Diagram menggambarkan hubungan antara pengguna (admin) dengan fitur-fit
 
 **Gambar Use Case Diagram:**
 
-![Use Case Diagram](gambar/use-case-diagram.png)
+![Use Case Diagram](UseCase.png)
 
 ## 3. Rancangan UI (Mockup)
 
@@ -70,7 +77,12 @@ Rancangan UI merupakan gambaran tampilan aplikasi sebelum dijalankan. Mockup apl
 
 **Gambar Rancangan UI:**
 
-![Mockup UI](gambar/mockup-ui.png)
+![Mockup UI](UC1.png)
+![Mockup UI](UC2.png)
+![Mockup UI](UC3.png)
+![Mockup UI](UC4.png)
+![Mockup UI](UC5.png)
+
 
 ## 4. Cara Menjalankan Aplikasi
 
